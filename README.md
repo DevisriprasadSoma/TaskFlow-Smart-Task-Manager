@@ -5,6 +5,17 @@ TaskFlow is a full-stack task management application designed to help users orga
 
 Built using React, Python FastAPI, and SQLite, the application provides a clean dashboard with task management functionality and persistent data storage.
 
+## Application Screenshots
+
+### Dashboard
+![TaskFlow Dashboard](screenshots/dashboard.png)
+
+### Add Task
+![Add Task](screenshots/add-task.png)
+
+### Task Management
+![Task Management](screenshots/task-management.png)
+
 ## Features
 
 - Create new tasks with title and description.
@@ -84,8 +95,7 @@ task-manager-app/
 
 ```bash
 git clone https://github.com/DevisriprasadSoma/TaskFlow-Smart-Task-Manager.git
-cd task-manager-app
-```
+cd TaskFlow-Smart-Task-Manager
 
 ### 2. Backend Setup
 

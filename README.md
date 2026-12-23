@@ -83,8 +83,7 @@ task-manager-app/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd task-manager-app
+git clone https://github.com/DevisriprasadSoma/TaskFlow-Smart-Task-Manager.gitcd task-manager-app
 ```
 
 ### 2. Backend Setup

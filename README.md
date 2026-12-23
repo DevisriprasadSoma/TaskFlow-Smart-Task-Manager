@@ -91,11 +91,15 @@ task-manager-app/
 
 ## Installation and Setup
 
+
 ### 1. Clone the Repository
+
+Open your terminal and run:
 
 ```bash
 git clone https://github.com/DevisriprasadSoma/TaskFlow-Smart-Task-Manager.git
 cd TaskFlow-Smart-Task-Manager
+```
 
 ### 2. Backend Setup
 
@@ -111,31 +115,27 @@ Create a Python virtual environment:
 python -m venv venv
 ```
 
-Activate it on Windows:
+Activate the virtual environment on Windows:
 
 ```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
-Install dependencies:
+Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Start the FastAPI server:
+Start the FastAPI development server:
 
 ```bash
 python -m uvicorn main:app --reload
 ```
 
-Backend URL:
+**Backend URL:** http://127.0.0.1:8000
 
-http://127.0.0.1:8000
-
-API documentation:
-
-http://127.0.0.1:8000/docs
+**API Documentation (Swagger UI):** http://127.0.0.1:8000/docs
 
 ### 3. Frontend Setup
 
